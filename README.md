@@ -11,6 +11,7 @@ An iOS 7-themed Android 2.3.7 (Gingerbread / CyanogenMod 7.2) custom ROM ported 
 ## 📦 Files Included
 1. **`Compact2_RFS_Boot_v2.zip`** *(In Repository)* — Custom CM7 kernel + embedded Compact Recovery (CWM v5.0.2.8), repacked with an RFS-patched LZMA ramdisk.
 2. **`iOS7_GTS6102_RFS_Complete.zip`** *(In [Releases](../../releases))* — The ported iOS 7 (JoyOS V1.2.4) ROM with all symlinks converted to physical files and an RFS-compatible Edify installer.
+please use the latesr releases
 
 ---
 
@@ -26,7 +27,8 @@ An iOS 7-themed Android 2.3.7 (Gingerbread / CyanogenMod 7.2) custom ROM ported 
 ### Step-by-Step Flashing Guide
 1. **Download the two files:**
    * Download **`Compact2_RFS_Boot_v2.zip`** from the main repository files.
-   * Download **`iOS7_GTS6102_RFS_Complete.zip`** from the **https://github.com/linuxdev-k/ios-7-rom-for-samsung-gts-1602/releases/tag/v1.0** page.(only the complete .zip is required)
+   * Download **`iOS7_GTS6102_RFS_Complete.zip`** from the **releases ** page.(only the complete .zip is required)
+   * use the latest release .
     
 2. **Copy both files to your SD card:**
    * Place **`Compact2_RFS_Boot_v2.zip`** and **`iOS7_GTS6102_RFS_Complete.zip`** onto the root of your microSD card.
