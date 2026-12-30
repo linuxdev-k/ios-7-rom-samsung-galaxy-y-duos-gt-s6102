@@ -16,7 +16,7 @@ An iOS 7-themed Android 2.3.7 (Gingerbread / CyanogenMod 7.2) custom ROM ported 
 
 ## 📲 Installation Process (Flashing on `GT-S6102`)
 
-> ⚠️ **Disclaimer:** Flashing custom kernels and ROMs carries risk. Back up your current data before proceeding.
+> ⚠️ **Disclaimer:** FLASHING CUSTOM ROMS CARRIRES RISK , VOIDS YOUR WARRENTY ,MAY BRICK YOUR DEVICE . I AM NOT REPONSIBLE TO ANY DAMAGE DONE TO YOUR DEVICE. FOLLOW THIS GUIDE IF UR ONLY CONFIDENT IN DOING THIS. 
 
 ### Prerequisites
 * A **Samsung Galaxy Y Duos (`GT-S6102`)**
